@@ -1,0 +1,5 @@
+pandas
+pandas_datareader
+yfinance
+python-dotenv
+setuptools
